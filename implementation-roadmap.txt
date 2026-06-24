@@ -1,0 +1,151 @@
+# Beginner JavaScript Project: To-Do List App
+
+## Objective
+
+Build a simple To-Do List application where users can:
+
+* Add a task
+* View tasks
+* Delete tasks
+
+
+==== Step 1: Create the User Interface ====
+
+Create the following elements:
+
+* A heading (To-Do List)
+* An input field for entering tasks
+* An Add button
+* A container where tasks will be displayed
+
+
+==== Step 2: Get the User's Task =====
+
+When the user clicks the Add button:
+
+1. Select the input field.
+2. Get the value entered by the user.
+3. Store the value in a variable.
+
+
+==== Step 3: Validate the Input ======
+
+Before adding the task:
+
+===== Logic ====
+
+IF input field is empty
+    Display an alert message
+    Stop the process
+ELSE
+    Continue
+
+
+==== Goal ====
+
+Prevent users from adding empty tasks.
+
+
+===== Step 4: Create a New Task Item =====
+
+When a valid task is entered:
+
+===== Steps ====
+
+1. Create a container for the task.
+2. Add the task text.
+3. Create a Delete button.
+4. Place both inside the task container.
+
+
+===== Step 5: Display the Task ====
+
+After creating the task item:
+
+===== Steps ====
+
+Take the task item
+Add it to the task list container
+Display it on the page
+
+
+======= Step 6: Delete a Task ========
+
+When the Delete button is clicked:
+
+==== Logic ====
+
+Find the task item that owns the button by it's ID
+
+
+
+====== Complete Application Flow =====
+
+User enters a task
+        ↓
+Clicks Add Button
+        ↓
+Check if input is empty
+        ↓
+Valid?
+ ┌───────┴────────┐
+ │                │
+No               Yes
+ │                │
+Show Alert    Create Task Item
+                  ↓
+            Display Task
+                  ↓
+           Clear Input Field
+                  ↓
+         Wait for Next Action
+                  ↓
+       User Clicks Delete
+                  ↓
+            Remove Task
+```
+
+---
+
+## Bonus Challenge 1: Task Counter
+
+Display:
+
+```
+Total Tasks: 3
+```
+
+Update the number whenever:
+
+* A task is added
+* A task is deleted
+
+---
+
+## Bonus Challenge 2: Mark Task as Completed
+
+Add a Complete button.
+
+```
+Learn JavaScript
+
+[Complete] [Delete]
+```
+
+When completed:
+
+```
+
+
+====== Concepts Practiced ==========
+
+* Variables
+* DOM Selection
+* Functions
+* Event Listeners
+* Input Validation
+* Creating Elements
+* Appending Elements
+* Removing Elements
+* Conditional Statements
+* User Interaction
